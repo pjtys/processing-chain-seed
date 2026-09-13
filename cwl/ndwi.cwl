@@ -1,4 +1,3 @@
-#!/usr/bin/env cwl-runner
 cwlVersion: v1.2
 $namespaces:
   s: https://schema.org/
